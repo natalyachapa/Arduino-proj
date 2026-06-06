@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "johnny-five": "^2.1.0",
+    "play-sound": "^1.1.6",
+    "speaker": "^0.5.5",
+    "tone": "^15.1.22",
+    "wav": "^1.0.2"
+  }
+}
